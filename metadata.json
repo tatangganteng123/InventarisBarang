@@ -1,0 +1,6 @@
+{
+  "name": "Inventaris Kantor & Pelacakan QR",
+  "description": "Sistem Manajemen Inventaris Kantor dengan Pelacakan Aset QR Code, Pengajuan & Notifikasi Peminjaman Barang.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
